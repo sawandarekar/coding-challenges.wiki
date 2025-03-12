@@ -1,6 +1,6 @@
 * Data Structures
 * Back to Basics
-* Java
+* [Java](https://github.com/sawandarekar/coding-challenges/wiki/Java)
   * Core
   * Advanced
 * Spring
